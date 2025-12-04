@@ -1,0 +1,29 @@
+---
+// AnnouncementCard.astro
+const { title, date, category } = Astro.props;
+const link = "http://uin-suska.ac.id/pengumuman/";
+---
+
+<a
+  href={link}
+  target="_blank"
+  class="group block rounded-xl overflow-hidden shadow-md
+         bg-white dark:bg-[#0e0f0e]
+         border border-green-200/60 dark:border-green-700/40
+         hover:border-green-400 hover:shadow-xl
+         hover:shadow-green-300/30 dark:hover:shadow-green-700/20
+         transition-all duration-300"
+>
+  <div class="p-5">
+    <p class="text-sm text-gray-500 dark:text-gray-400">{date}</p>
+    <h3
+      class="mt-2 text-lg font-semibold
+             text-gray-900 dark:text-white
+             group-hover:text-green-600 dark:group-hover:text-green-400
+             transition-colors duration-300"
+    >
+      {title}
+    </h3>
+    <p class="mt-1 text-sm text-gray-500 dark:text-gray-400">{category}</p>
+  </div>
+</a>

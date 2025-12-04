@@ -1,0 +1,41 @@
+---
+import "../styles/global.css";
+import Navbar from "../components/Navbar.astro";
+import Footer from "../components/Footer.astro";
+import DarkModeToggle from "../components/DarkModeToggle.astro";
+
+const { title = "Teknik Informatika UIN Suska Riau" } = Astro.props;
+---
+
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+
+    <!-- Aksen tema (untuk warna highlight browser) -->
+    <meta name="theme-color" content="#16a34a" />
+  </head>
+
+  <body
+    class="
+      bg-gradient-to-b from-white to-green-50 
+      dark:from-black dark:to-gray-900 
+      text-gray-900 dark:text-gray-100
+      transition-colors duration-300
+    "
+  >
+    <!-- NAVBAR -->
+    <Navbar>
+      <DarkModeToggle slot="dark-toggle" />
+    </Navbar>
+
+    <!-- PAGE CONTENT -->
+    <main class="min-h-screen text-center pb-20 pt-4 md:pt-10">
+      <slot />
+    </main>
+
+    <!-- FOOTER -->
+    <Footer />
+  </body>
+</html>

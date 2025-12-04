@@ -1,0 +1,21 @@
+---
+import ArticleLayout from "../../layouts/ArticleLayout.astro";
+
+// Ambil data md (contoh)
+const { slug } = Astro.params;
+
+const artikel = {
+	title: "Judul Berita 1",
+	date: "2025-02-01",
+	content: `
+  <p>Ini isi berita lengkap…</p>
+  `,
+};
+---
+
+<ArticleLayout
+	title={artikel.title}
+	date={artikel.date}
+>
+	<Fragment set:html={artikel.content} />
+</ArticleLayout>

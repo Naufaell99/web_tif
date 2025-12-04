@@ -1,0 +1,20 @@
+[
+  {
+    "date": "2025-12-05",
+    "title": "Kuliah Umum: Teknologi AI untuk Masa Depan",
+    "category": "Akademik",
+    "description": "Kuliah umum oleh narasumber ahli AI internasional. Mahasiswa dan dosen wajib hadir di aula utama."
+  },
+  {
+    "date": "2025-12-10",
+    "title": "Workshop Riset Mahasiswa TIF",
+    "category": "Kemahasiswaan",
+    "description": "Workshop interaktif untuk pengembangan proyek riset mahasiswa Teknik Informatika."
+  },
+  {
+    "date": "2025-12-15",
+    "title": "Seminar Keamanan Siber Nasional",
+    "category": "Akademik",
+    "description": "Seminar menghadirkan pembicara nasional terkait tren keamanan siber terbaru."
+  }
+]

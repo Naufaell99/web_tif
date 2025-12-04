@@ -1,0 +1,14 @@
+---
+const { title, date, link } = Astro.props;
+---
+
+<a
+	href={link}
+	class="p-5 rounded-xl bg-white dark:bg-[#111] border border-gray-200 dark:border-gray-800 shadow hover:shadow-md transition"
+>
+	<p class="text-sm text-gray-500 dark:text-gray-400">{date}</p>
+
+	<h3 class="mt-1 text-lg font-semibold text-gray-900 dark:text-white">
+		{title}
+	</h3>
+</a>

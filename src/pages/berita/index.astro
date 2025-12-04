@@ -1,0 +1,38 @@
+---
+import MainLayout from "../../layouts/MainLayout.astro";
+import NewsCard from "../../components/NewsCard.astro";
+
+const berita = [
+	{
+		title: "Judul Berita 1",
+		slug: "judul-berita-1",
+		date: "2025-02-01",
+		excerpt: "Ini ringkasan berita singkat...",
+		image: "../../src/assets/berita.jpeg",
+	},
+	{
+		title: "Judul Berita 1",
+		slug: "judul-berita-1",
+		date: "2025-02-01",
+		excerpt: "Ini ringkasan berita singkat...",
+		image: "../../src/assets/berita.jpeg",
+	},
+	{
+		title: "Judul Berita 1",
+		slug: "judul-berita-1",
+		date: "2025-02-01",
+		excerpt: "Ini ringkasan berita singkat...",
+		image: "../../src/assets/berita.jpeg",
+	},
+];
+---
+
+<MainLayout title="Berita TIF">
+	<section class="max-w-6xl mx-auto px-4 pt-24 pb-10">
+		<h1 class="text-3xl font-bold mb-6 text-center">Berita Terbaru</h1>
+
+		<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+			{berita.map((b) => <NewsCard {...b} />)}
+		</div>
+	</section>
+</MainLayout>

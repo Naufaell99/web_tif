@@ -1,0 +1,87 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import Hero from "../components/Hero.astro";
+import NewsCard from "../components/NewsCard.astro";
+import AnnouncementCard from "../components/AnnouncementCard.astro";
+import Timeline from "../components/Timeline.astro";
+
+import newsList from "../data/berita/_berita.json";
+
+const latestNews = newsList.slice(0, 3);
+
+// Demo data (nanti bisa diambil dari /data/)
+const berita = [
+	{
+		title: "Mahasiswa TIF Raih Juara Nasional",
+		image: "src/assets/berita.jpeg",
+		date: "20 November 2025",
+		link: "/berita/juara-nasional",
+	},
+	{
+		title: "Kuliah Umum: AI untuk Masa Depan",
+		image: "src/assets/berita.jpeg",
+		date: "15 November 2025",
+		link: "/berita/kuliah-umum-ai",
+	},
+	{
+		title: "Kuliah Umum: AI untuk Masa Depan",
+		image: "src/assets/berita.jpeg",
+		date: "15 November 2025",
+		link: "/berita/kuliah-umum-ai",
+	},
+];
+
+const pengumuman = [
+	{
+		id: 1,
+		title: "Jadwal UAS Semester Ganjil",
+		date: "Desember 2025",
+		description:
+			"UAS semester ganjil akan dilaksanakan pada tanggal 10-20 Desember 2025.",
+		link: "/pengumuman/uas",
+	},
+	{
+		id: 2,
+		title: "Pembayaran UKT Semester Ganjil",
+		date: "Desember 2025",
+		description:
+			"Pembayaran UKT untuk semester ganjil dibuka mulai 1 Desember 2025 sampai 15 Desember 2025.",
+		link: "/pengumuman/ukt",
+	},
+];
+---
+
+<MainLayout title="Teknik Informatika UIN Suska Riau">
+	<Hero />
+
+	<!-- Berita -->
+	<section class="max-w-7xl mx-auto px-4 mt-20">
+		<h2 class="text-3xl font-bold mb-6">Berita Terbaru</h2>
+
+		<div class="grid md:grid-cols-3 gap-6">
+			{berita.map((item) => <NewsCard {...item} />)}
+		</div>
+
+		<a
+			href="https://tif.uin-suska.ac.id/berita/"
+			class="block mt-6 text-blue-600 dark:text-blue-400"
+		>
+			Lihat semua berita →
+		</a>
+	</section>
+	<!-- Pengumuman -->
+	<section class="max-w-7xl mx-auto px-4 mt-20 mb-20">
+		<h2 class="text-3xl font-bold mb-6 text-center">Pengumuman</h2>
+
+		<div class="grid md:grid-cols-2 gap-6">
+			{pengumuman.map((item) => <AnnouncementCard {...item} />)}
+		</div>
+
+		<a
+			href="/pengumuman"
+			class="block mt-6 text-blue-600 dark:text-blue-400 text-center"
+		>
+			Lihat semua pengumuman →
+		</a>
+	</section>
+</MainLayout>
